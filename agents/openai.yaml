@@ -1,0 +1,4 @@
+interface:
+  display_name: "Oracle Coolify WordPress Operations"
+  short_description: "Secure Oracle A1, Coolify, WordPress, backups and Gmail OAuth"
+  brand_color: "#1976A3"
