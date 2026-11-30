@@ -1,4 +1,14 @@
+<div align="center">
+
 # Oracle Coolify WordPress Operations
+
+**Self-hosted web infrastructure · Secure operations**
+
+[![Harpreet Singh Lab](https://img.shields.io/badge/Harpreet%20Singh%20Lab-0D1117?style=flat-square&logo=github&logoColor=white)](https://github.com/harryin09-labs) ![Focus](https://img.shields.io/badge/Focus-DevOps-0969DA?style=flat-square)
+
+</div>
+
+---
 
 A reusable, verification-first ChatGPT Skill for deploying, securing, backing up, restoring, and maintaining WordPress on an Oracle Cloud Always Free Ampere A1 instance with Coolify.
 
